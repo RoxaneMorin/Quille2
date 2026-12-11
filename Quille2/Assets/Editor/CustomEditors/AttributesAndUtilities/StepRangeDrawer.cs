@@ -3,13 +3,13 @@ using System.Collections.Generic;
 using UnityEditor;
 using UnityEngine;
 
-
 [CustomPropertyDrawer(typeof(StepRangeAttribute))]
 public class StepRangeDrawer : PropertyDrawer
 {
     public override void OnGUI(Rect position, SerializedProperty property, GUIContent label)
     {
         StepRangeAttribute stepRangeAttribute = attribute as StepRangeAttribute;
+
 
         if (property.propertyType == SerializedPropertyType.Float)
         {

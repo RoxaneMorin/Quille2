@@ -47,7 +47,7 @@ namespace QuilleUI
         [SerializeField] protected float ownerScreenPosYTopOfPivot;
         [SerializeField] protected float ownerScreenPosYBottomOfPivot;
 
-        [SerializeField] protected FourDirections currentDirection;
+        [SerializeField] protected FourDirection currentDirection;
 
 
 
@@ -253,7 +253,7 @@ namespace QuilleUI
         public bool IsDirty { get { return isDirty; } }
         public void SetDirty() { isDirty = true; }
 
-        public FourDirections CurrentDirection
+        public FourDirection CurrentDirection
         {
             get { return currentDirection; }
             set
@@ -362,17 +362,17 @@ namespace QuilleUI
 
         protected void SetBubbleDirectionFromCursorPos(Vector2 cursorPos)
         {
-            (FourDirections, float) closestSideToCursor = GetClosestSideToPoint(cursorPos);
+            (FourDirection, float) closestSideToCursor = GetClosestSideToPoint(cursorPos);
 
             // TODO: account for the edge of the screen?
 
             CurrentDirection = closestSideToCursor.Item1;
         }
-        protected void UpdateVisualBubbleDirection(FourDirections direction)
+        protected void UpdateVisualBubbleDirection(FourDirection direction)
         {
             switch (direction)
             {
-                case FourDirections.Top:
+                case FourDirection.Top:
                     {
                         myRect.pivot = new Vector2(0.5f, 0.0f);
                         myRect.anchorMin = myRect.anchorMax = new Vector2(0.5f, 1.0f);
@@ -386,7 +386,7 @@ namespace QuilleUI
 
                         break;
                     }
-                case FourDirections.Bottom:
+                case FourDirection.Bottom:
                     {
                         myRect.pivot = new Vector2(0.5f, 1.0f);
                         myRect.anchorMin = myRect.anchorMax = new Vector2(0.5f, 0.0f);
@@ -400,7 +400,7 @@ namespace QuilleUI
 
                         break;
                     }
-                case FourDirections.Right:
+                case FourDirection.Right:
                     {
                         myRect.pivot = new Vector2(0.0f, 0.5f);
                         myRect.anchorMin = myRect.anchorMax = new Vector2(1.0f, 0.5f);
@@ -414,7 +414,7 @@ namespace QuilleUI
 
                         break;
                     }
-                case FourDirections.Left:
+                case FourDirection.Left:
                     {
                         myRect.pivot = new Vector2(1.0f, 0.5f);
                         myRect.anchorMin = myRect.anchorMax = new Vector2(0.0f, 0.5f);
@@ -433,10 +433,10 @@ namespace QuilleUI
             }
         }
 
-        protected (FourDirections, float) GetClosestSideToPoint(Vector2 point)
+        protected (FourDirection, float) GetClosestSideToPoint(Vector2 point)
         {
-            (FourDirections, float) closestTopBottom = GetSideTopBottomClosestToPoint(point);
-            (FourDirections, float) closestRightLeft = GetSideRightLeftClosestToPoint(point);
+            (FourDirection, float) closestTopBottom = GetSideTopBottomClosestToPoint(point);
+            (FourDirection, float) closestRightLeft = GetSideRightLeftClosestToPoint(point);
 
             if (closestTopBottom.Item2 < closestRightLeft.Item2)
             {
@@ -447,32 +447,32 @@ namespace QuilleUI
                 return closestRightLeft;
             }
         }
-        protected (FourDirections, float) GetSideTopBottomClosestToPoint(Vector2 point)
+        protected (FourDirection, float) GetSideTopBottomClosestToPoint(Vector2 point)
         {
             float distFromTop = Mathf.Abs(ownerScreenPosYTopOfPivot - point.y);
             float distFromBottom = Mathf.Abs(ownerScreenPosYBottomOfPivot - point.y);
 
             if (distFromTop < distFromBottom)
             {
-                return (FourDirections.Top, distFromTop);
+                return (FourDirection.Top, distFromTop);
             }
             else
             {
-                return (FourDirections.Bottom, distFromBottom);
+                return (FourDirection.Bottom, distFromBottom);
             }
         }
-        protected (FourDirections, float) GetSideRightLeftClosestToPoint(Vector2 point)
+        protected (FourDirection, float) GetSideRightLeftClosestToPoint(Vector2 point)
         {
             float distFromRight = Mathf.Abs(ownerScreenPosXRightOfPivot - point.x);
             float distFromLeft = Mathf.Abs(ownerScreenPosXLeftOfPivot - point.x);
 
             if (distFromRight < distFromLeft)
             {
-                return (FourDirections.Right, distFromRight);
+                return (FourDirection.Right, distFromRight);
             }
             else
             {
-                return (FourDirections.Left, distFromLeft);
+                return (FourDirection.Left, distFromLeft);
             }
         }
 

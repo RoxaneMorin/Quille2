@@ -1,0 +1,4 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UITests/CustomControls/FoldingPanel/FoldingPanel.uss?fileID=7433441132597879392&amp;guid=7ad7a66524159914290ba89a65ac1334&amp;type=3#FoldingPanel"/>
+    <FoldingPanelElement name="FoldingPanelElement" is-open="true"/>
+</ui:UXML>

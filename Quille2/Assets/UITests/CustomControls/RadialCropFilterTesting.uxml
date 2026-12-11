@@ -1,0 +1,4 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:VisualElement name="RadialCropFilter" style="flex-grow: 1; background-image: resource(&quot;Sprites/UI/UI_Minus#UI_Minus&quot;); -unity-background-scale-mode: scale-to-fit; filter: filter(url(&quot;project://database/Assets/UITests/CustomControls/RadialCropFilter.asset?fileID=11400000&amp;guid=d0a6cefba51d373468205fa397572a32&amp;type=2#RadialCropFilter&quot;) 0.5 0.5 -1.6); display: none; visibility: hidden;"/>
+    <RadialElement value="14.7" tris-count="8" origin="0.605,0.371" style="flex-grow: 1; width: 1132px;"/>
+</ui:UXML>

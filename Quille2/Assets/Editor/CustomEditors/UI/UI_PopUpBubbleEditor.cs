@@ -59,7 +59,7 @@ public class UI_PopUpBubbleEditor : Editor
     private float cachedTailDistance;
     private Vector2 cachedTailSize;
 
-    private FourDirections cachedCurrentDirection;
+    private FourDirection cachedCurrentDirection;
 
 
     // METHODS
@@ -271,7 +271,7 @@ public class UI_PopUpBubbleEditor : Editor
             EditorGUILayout.Space(EditorGUIUtility.singleLineHeight / 2f);
 
             EditorGUI.BeginChangeCheck();
-            cachedCurrentDirection = (FourDirections)EditorGUILayout.EnumPopup("Current Direction", targetPopUpBubble.CurrentDirection);
+            cachedCurrentDirection = (FourDirection)EditorGUILayout.EnumPopup("Current Direction", targetPopUpBubble.CurrentDirection);
             if (EditorGUI.EndChangeCheck())
             {
                 Undo.RecordObject(targetPopUpBubble, "Change PopUpBubble Current Direction");

@@ -1,0 +1,66 @@
+:root {
+    --content-padding: 4px;
+}
+
+.folding-panel-element__background {
+    border-top-width: 3px;
+    border-right-width: 3px;
+    border-bottom-width: 3px;
+    border-left-width: 3px;
+    border-left-color: rgb(153, 153, 153);
+    border-right-color: rgb(153, 153, 153);
+    border-top-color: rgb(153, 153, 153);
+    border-bottom-color: rgb(153, 153, 153);
+    background-color: rgb(177, 177, 177);
+    padding-top: var(--content-padding);
+    padding-right: var(--content-padding);
+    padding-bottom: var(--content-padding);
+    padding-left: var(--content-padding);
+    flex-grow: 1;
+    flex-direction: row;
+    height: 100%;
+    width: 100%;
+}
+
+.folding-panel-element__background > * {
+    border-top-width: 2px;
+    border-right-width: 2px;
+    border-bottom-width: 2px;
+    border-left-width: 2px;
+    border-left-color: rgb(163, 163, 163);
+    border-right-color: rgb(163, 163, 163);
+    border-top-color: rgb(163, 163, 163);
+    border-bottom-color: rgb(163, 163, 163);
+    border-top-left-radius: 2px;
+    border-top-right-radius: 2px;
+    border-bottom-right-radius: 2px;
+    border-bottom-left-radius: 2px;
+    background-color: rgb(204, 204, 204);
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: 0;
+    margin-left: 0;
+}
+
+.folding-panel-element__button {
+    margin-left: var(--content-padding);
+    margin-right: 0;
+}
+
+.folding-panel-element__button.layout-right {
+    margin-right: var(--content-padding);
+    margin-left: 0;
+}
+
+.folding-panel-element__button.layout-closed {
+    margin-right: 0;
+    margin-left: 0;
+}
+
+.folding-panel-element__drag-grip {
+    background-image: resource("Sprites/UI/UI_Right");
+}
+
+.folding-panel-element__drag-grip.layout-right {
+    background-image: resource("Sprites/UI/UI_Left#UI_Left");
+}

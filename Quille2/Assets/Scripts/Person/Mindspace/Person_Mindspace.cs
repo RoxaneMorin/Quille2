@@ -18,6 +18,13 @@ namespace Quille
         [SerializeField] private Thought newThought;
 
 
+
+
+        // PROPERTIES
+        public List<Thought> MyThoughts {  get { return myThoughts; }}
+
+
+
         [ContextMenu("Test giving a thought")]
         public void GivePersonThought()
         {

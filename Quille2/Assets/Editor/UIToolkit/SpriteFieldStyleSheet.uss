@@ -22,6 +22,7 @@
     -unity-background-scale-mode: scale-to-fit;
     min-height: var(--unity-metrics-single_line-height);
     background-color: var(--unity-colors-preview-background);
+    aspect-ratio: 1;
 }
 
 .sprite-field__preview {

@@ -1,0 +1,69 @@
+.bar-gauge {
+    flex-grow: 1;
+    aspect-ratio: 8;
+    max-width: 512px;
+    max-height: 64px;
+    align-items: center;
+    justify-content: center;
+    align-self: center;
+    align-content: stretch;
+    flex-direction: row;
+}
+
+.bar-gauge__background {
+    background-color: rgba(255, 255, 255, 0.502);
+    flex-grow: 1;
+    align-items: center;
+    justify-content: center;
+    align-self: stretch;
+    align-content: stretch;
+    border-left-color: rgb(140, 140, 140);
+    border-right-color: rgb(140, 140, 140);
+    border-top-color: rgb(140, 140, 140);
+    border-bottom-color: rgb(140, 140, 140);
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+.bar-gauge__overlay {
+    flex-grow: 1;
+    justify-content: center;
+    align-self: stretch;
+    align-content: center;
+    border-left-color: rgb(166, 166, 166);
+    border-right-color: rgb(166, 166, 166);
+    border-top-color: rgb(166, 166, 166);
+    border-bottom-color: rgb(166, 166, 166);
+    background-image: resource("Sprites/UI/NeedBar");
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+    border-top-left-radius: 9px;
+    border-top-right-radius: 9px;
+    border-bottom-right-radius: 9px;
+    border-bottom-left-radius: 9px;
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    right: 0;
+}
+
+.bar-gauge__fill {
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    justify-content: flex-end;
+    align-self: stretch;
+    align-content: center;
+    flex-grow: 1;
+    background-image: resource("Sprites/UI/NeedBarFill");
+}

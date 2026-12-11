@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: fc87644bcaae9734b987f5fecf2e3b3d
+guid: 1e20b8e8d1df2d04f9378e1253e70bef
 ScriptedImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -7,5 +7,4 @@ ScriptedImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-  script: {fileID: 12385, guid: 0000000000000000e000000000000000, type: 0}
-  disableValidation: 0
+  script: {fileID: 13804, guid: 0000000000000000e000000000000000, type: 0}

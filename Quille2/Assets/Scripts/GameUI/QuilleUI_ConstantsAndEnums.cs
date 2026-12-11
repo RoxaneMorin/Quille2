@@ -4,11 +4,23 @@ using UnityEngine;
 
 namespace QuilleUI
 {
-    public enum FourDirections
+    public enum FourDirection
     {
         Top,
         Bottom,
         Right,
         Left
+    }
+
+    public enum HorizontalDirection
+    {
+        Left,
+        Right
+    }
+
+    public enum VerticalDirection
+    {
+        Bottom,
+        Top
     }
 }

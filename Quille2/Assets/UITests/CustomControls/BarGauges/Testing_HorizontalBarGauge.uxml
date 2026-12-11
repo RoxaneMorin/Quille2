@@ -1,0 +1,4 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UITests/CustomControls/BarGauges/BarGaugeHorizontal_StyleSheet.uss?fileID=7433441132597879392&amp;guid=2b94f223e712f9b4d8a09bf5e57ef33c&amp;type=3#BarGaugeHorizontal_StyleSheet"/>
+    <BarGauge colour-gradient="Blend:{0,#7D001AFF};{0.1000076,#FF3100FF};{0.2500038,#FF8400FF};{0.5000076,#FFFF00FF};{0.9000076,#00FF0FFF};{1,#00FAFFFF}+{0,1};{1,1}" value="54.5" fill-direction="LeftToRight" style="opacity: 1; align-items: center; align-content: stretch; align-self: center; flex-direction: row; margin-top: 10px; margin-right: 10px; margin-bottom: 10px; margin-left: 10px;"/>
+</ui:UXML>
